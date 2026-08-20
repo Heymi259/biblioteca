@@ -1,0 +1,10 @@
+ubuntu   seat0        2026-08-20 15:06 (login screen)
+ubuntu   :1           2026-08-20 15:06 (:1)
+total 28
+drwxrwxr-x 6 ubuntu ubuntu 4096 Aug 20 18:56 .
+drwxrwxr-x 6 ubuntu ubuntu 4096 Aug 20 16:50 ..
+drwxrwxr-x 2 ubuntu ubuntu 4096 Aug 20 18:56 evidencias
+drwxrwxr-x 2 ubuntu ubuntu 4096 Aug 20 18:56 linux
+drwxrwxr-x 2 ubuntu ubuntu 4096 Aug 20 18:56 mongo
+-rw-rw-r-- 1 ubuntu ubuntu   98 Aug 20 18:56 salida.txt
+drwxrwxr-x 2 ubuntu ubuntu 4096 Aug 20 18:56 sql
